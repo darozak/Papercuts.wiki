@@ -1,0 +1,1 @@
+Advantage is a [[Metric]] that indicates the player's advantage in a particular [[Challenge]].
